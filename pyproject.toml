@@ -1,0 +1,21 @@
+[project]
+name = "dosei-sedation-eeg-validation"
+version = "1.0.0"
+description = "Analysis code for frontal EEG versus pharmacokinetic baselines on the DOSE-I propofol sedation dataset"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [
+    { name = "Andrew Hannum", email = "andrew.hannum@du.edu" },
+]
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2.1",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "pycatch22>=0.4.5",
+    "scikit-learn>=1.5",
+    "scipy>=1.14",
+    "statsmodels>=0.14",
+    "torch>=2.4",
+]
